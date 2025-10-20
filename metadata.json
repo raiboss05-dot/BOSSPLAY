@@ -1,0 +1,5 @@
+{
+  "name": "Copy of BOSSPLAY - Tournament ",
+  "description": "A mobile-first tournament web application with a full-featured user and admin panel. This version includes a manual UPI deposit and withdrawal system, allowing admins to set their payment details and manage user transaction requests.",
+  "requestFramePermissions": []
+}
